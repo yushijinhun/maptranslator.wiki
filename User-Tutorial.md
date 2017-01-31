@@ -61,3 +61,30 @@ Select a string in 'Original texts' window, open the context menu, and click on 
 A string can appear more than one time in a world. You can press `Ctrl+N`/`Ctrl+P` to find the next/previous appearance.
 
 The strings that need to be translated are highlighted with green in 'NBT Explorer'.
+
+
+## Shortcut keys
+|Context|Key|Description|
+|----|----|----|
+|Original texts|`Ctrl+C`|Copy selected string|
+|Original texts|`Ctrl+F`|Show find box|
+|Original texts|`Esc`|Hide find box|
+|Original texts|`Ctrl+G`|Show the source of selected string in 'NBT Explorer'|
+|Translate|`Ctrl+Enter`|Edit selected translation in pop-up dialog|
+|Translate|`Delete`|Delete selected translation|
+|Translate(Dialog)|`Ctrl+Enter`|Submit translation|
+|NBT Explorer|`Ctrl+N`|Find next|
+|NBT Explorer|`Ctrl+P`|Find previous|
+|NBT Explorer|`Ctrl+;`|Clear find content|
+|NBT Explorer|`Ctrl+G`|Show 'Go to node' dialog|
+|NBT Explorer|`Ctrl+O`|Copy the raw string of selected node<sup>\[1\]</sup>|
+|NBT Explorer|`Ctrl+C`|Copy the value of selected node|
+|NBT Explorer|`Ctrl+Q`|Copy the path of selected node|
+|NBT Explorer|`Ctrl+U`|Back to upper node|
+|NBT Explorer|`Ctrl+I`|Go into selected node|
+|NBT Explorer|`Ctrl+S`|Show in 'Original texts'|
+|Parsing error report|`Ctrl+G`|Go to the node which matches the selected path<sup>\[2\]</sup>|
+
+\[1\]: Some commands/JSON/NBT strings cannot be in the same format as input after parsing, they will be shown in 'Strings that cannot be ensured to be in the same format as input when outputting' in 'Parsing error report'.
+
+\[2\]: In 'Parsing error report'，the title of each error is the path of the node. Press `Ctrl+G` after selecting the path, and the corresponding node will be shown in 'NBT Explorer'.
