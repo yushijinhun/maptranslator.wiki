@@ -83,6 +83,7 @@ The strings that need to be translated are highlighted with green in 'NBT Explor
 |NBT Explorer|`Ctrl+U`|Back to upper node|
 |NBT Explorer|`Ctrl+I`|Go into selected node|
 |NBT Explorer|`Ctrl+S`|Show in 'Original texts'|
+|NBT Explorer|`Ctrl+E`|Edit selected node|
 |Parsing error report|`Ctrl+G`|Go to the node which matches the selected path<sup>\[2\]</sup>|
 
 \[1\]: Some commands/JSON/NBT strings cannot be in the same format as input(raw string) after parsing, they will be shown in 'Strings that cannot be ensured to be in the same format as input when outputting' in 'Parsing error report'.
