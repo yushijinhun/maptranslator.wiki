@@ -3,6 +3,8 @@ First, we need to open the world that we want to translate.
 
 ![open world dialog](https://to2mbn.github.io/maptranslator/images/user_tutorial/load_map.png)
 
+A dialog with title 'Choose NBT version' will be shown. Normally, the input version should be the same as the output version. You need to choose the NBT version according to the Minecraft version of the map.
+
 Then, we come to the main interface.
 
 ![main interface(not loaded)](https://to2mbn.github.io/maptranslator/images/user_tutorial/main_init.png)
